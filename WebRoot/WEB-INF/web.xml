@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE web-app PUBLIC "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN" "http://java.sun.com/dtd/web-app_2_3.dtd">
+<web-app>
+  <servlet>
+    <servlet-name>RegisterServlet</servlet-name>
+    <servlet-class>com.account.servlet.RegisterServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>com.account.servlet.LoginServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>InsertBillServlet</servlet-name>
+    <servlet-class>com.account.servlet.InsertBillServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>FindALLBillServlet</servlet-name>
+    <servlet-class>com.account.servlet.FindAllBillServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>FindUserRealNameServlet</servlet-name>
+    <servlet-class>com.account.servlet.FindUserRealNameServlet</servlet-class>
+  </servlet>
+  <servlet>
+    <servlet-name>FindUserBillById</servlet-name>
+    <servlet-class>com.account.servlet.FindUserBillById</servlet-class>
+  </servlet>
+
+
+
+
+
+
+  <servlet-mapping>
+    <servlet-name>RegisterServlet</servlet-name>
+    <url-pattern>/servlet/Register</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/servlet/Login</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>InsertBillServlet</servlet-name>
+    <url-pattern>/servlet/InsertBill</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>FindALLBillServlet</servlet-name>
+    <url-pattern>/servlet/FindAllBill</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>FindUserRealNameServlet</servlet-name>
+    <url-pattern>/servlet/FindUserRealName</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+    <servlet-name>FindUserBillById</servlet-name>
+    <url-pattern>/servlet/FindUserBillById</url-pattern>
+  </servlet-mapping>
+
+</web-app>
